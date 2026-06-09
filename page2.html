@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Apology</title>
+    <style>
+        body{
+            margin:0;
+            height:100vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            flex-direction:column;
+            background:#ffe5ec;
+            font-family:Arial,sans-serif;
+            text-align:center;
+        }
+
+        .box{
+            width:70%;
+            padding:40px;
+            background:white;
+            border-radius:20px;
+            box-shadow:0 0 20px rgba(0,0,0,0.2);
+            animation:slide 1.5s ease;
+        }
+
+        h1{
+            color:#ff4d6d;
+        }
+
+        p{
+            font-size:20px;
+            line-height:1.8;
+        }
+
+        .btn{
+            margin-top:20px;
+            padding:12px 30px;
+            background:#ff4d6d;
+            color:white;
+            border:none;
+            border-radius:25px;
+            cursor:pointer;
+            font-size:18px;
+        }
+
+        @keyframes slide{
+            from{
+                opacity:0;
+                transform:translateY(100px);
+            }
+            to{
+                opacity:1;
+                transform:translateY(0);
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="box">
+    <h1>Dear Best Friend ❤️</h1>
+
+    <p>
+        I know I made mistakes and hurt you.
+        I never wanted to become the reason for your sadness.
+        Every memory we've shared means a lot to me.
+        If I could go back and fix things, I would.
+        Please know that my friendship with you is priceless.
+    </p>
+
+    <button class="btn" onclick="location.href='page3.html'">
+        One Last Thing...
+    </button>
+</div>
+
+</body>
+</html>
